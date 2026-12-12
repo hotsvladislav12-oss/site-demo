@@ -160,8 +160,35 @@ footer {
     max-width: 1500px;
     margin: 0 auto;  }
     .partcount {
-    font-size: 55px;
+    font-size: 25px;
  }
+}
+@media (max-width: 390px) {
+    /* ... ваши стили для .count и .partcount ... */
+
+    header {
+        background-color: #ffffff;
+        display: flex;
+        justify-content: space-between; /* распределяет логотип и меню по краям */
+        align-items: center;
+        gap: 10px; /* уменьшаем огромный отступ с 70px до 10px */
+        padding: 10px 15px;
+        width: 100%;
+        box-sizing: border-box; /* чтобы padding не расширял блок за пределы экрана */
+    }
+
+    header img {
+        max-width: 60px; /* уменьшаем логотип, чтобы он не вылезал */
+        height: auto;
+    }
+
+    header a, header nav {
+        font-size: 14px; /* уменьшаем текст, чтобы он не обрезался */
+    }
+}
+
+
+ 
 
      
 
