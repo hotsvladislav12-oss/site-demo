@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Записатися на зустріч</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+
+            background-color: #fef3c7; 
+            font-family: Arial, Helvetica, sans-serif;
+            color: #222222;
+        }
+
+        header {
+
+            background-color: #ffffff;
+            display: flex;
+            justify-content: center;
+
+            align-items: center;
+            gap: 150px;
+            padding: 15px 20px;
+        }
+
+        .logo {
+            width: 60px;
+        }
+
+        .words {
+            display: flex;
+            gap: 30px;
+
+        }
+
+
+        .words a {
+            text-decoration: none;
+            color: #222222;
+            font-size: 17px;
+            font-weight: 500;
+        }
+        .words a:hover {
+            color: #e86f58;
+        }
+
+.forma {
+    width: 440px;
+    background-color: #ffffff;
+    margin: 50px auto;
+    padding: 25px;
+    border-radius: 15px;
+}
+h1 {
+    text-align: center;
+    margin-top: 0;
+}
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+textarea {
+    height: 90px;
+
+
+}
+
+
+
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #e86f58;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #d65a42;
+}
+footer {
+    background-color: #ffffff;
+    border-top: 1px solid #e2e8f0;
+    margin-top: 250px;
+    padding: 20px 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+}
+    </style>
+</head>
+
+<body>
+    <header class="nav">
+        <a href="index.html">
+            <img src="logo.png" alt="Логотип притулку" class="logo">
+        </a>
+        <div class="words">
+            <a href="pets.html">Знайти друга</a>
+           
+            <a href="form.html">Записатися на зустріч</a>
+        </div>
+    </header>
+
+<div class="forma">
+<h1>Записатися на зустріч</h1>
+<form>
+    Ваше ім'я
+    <input type="text" placeholder="Ім'я" required>
+    Телефон
+    <input type="tel" placeholder="+380..." required>
+
+    Вибір улюбленця
+    <select>
+        <option>Сніжок</option><option>Ася</option>
+        <option>Зефір</option>
+        <option>Іриска</option>
+        <option>Рекс</option>
+        <option>Бім</option>
+        <option>Арчі</option>
+        <option>Лада</option>
+    </select>
+
+    Коментар
+    <textarea placeholder="Коли вам зручно прийти?"></textarea>
+    <button type="submit">Відправити</button>
+</form>
+</div>
+ <footer>
+    <div class="footer-container">
+        <span>© 2026 Help-Pet — Притулок для тварин</span>
+        <span>м. Львів • +38 (099) 123-45-67</span>
+    </div>
+</footer>
+</body>
+</html>

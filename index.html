@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Знайди пухнастого друга</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #fef3c7; 
+            font-family: Arial, Helvetica, sans-serif;
+            color: #222222;
+        }
+        header {
+            background-color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 150px;
+            padding: 15px 20px;
+        }
+
+        .logo {
+            width: 60px;
+        }
+
+        .words {
+            display: flex;
+            gap: 30px;
+        }
+
+        .words a {
+            text-decoration: none;
+            color: #222222;
+            font-size: 17px;
+            font-weight: 500;
+        }
+
+        .words a:hover {
+            color: #e86f58;
+        }
+        .info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 50px;
+            max-width: 1100px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        .text-info {
+            flex: 1;
+        }
+
+        h1 {
+            font-size: 48px;
+            line-height: 1.15;
+            margin: 0 0 24px 0;
+            color: #1e293b;
+        }
+
+        h2 {
+            font-size: 18px;
+            font-weight: normal;
+            line-height: 1.5;
+            margin: 0 0 16px 0;
+            color: #334155;
+        }
+
+        p {
+            font-size: 18px;
+            font-weight: bold;
+            margin: 0 0 32px 0;
+            color: #1e293b;
+        }
+        .btn-find {
+            display: inline-block;
+            background-color: #e86f58;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            padding: 16px 40px;
+            border-radius: 8px;
+        }
+
+        .btn-find:hover {
+            background-color: #d65a43;
+        }
+        .mainphotocat {
+            width: 420px;
+            height: 420px;
+            object-fit: cover;
+            border-radius: 50%; 
+            border: 8px solid #ffffff;
+        }
+        .Results {
+            max-width: 1200px;
+            margin:0 auto;
+            text-align: center;
+            background-color: #ffffff;
+            padding: 35px;
+            box-sizing:border-box;
+            border: 1px solid #6383b6;
+            border-radius: 15px;
+
+        }
+        .resglad {
+            text-align: center;
+            font-size: 26px;
+        }
+        .count {
+        display:grid;
+         grid-template-columns:repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1500px;
+    margin: 0 auto;  }
+footer {
+    background-color: #ffffff;
+    border-top: 1px solid #e2e8f0;
+    margin-top: 60px;
+    padding: 20px 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.partcount {
+    font-size: 35px;
+}
+   @media (max-width: 760px) {
+    .info {
+        flex-direction: column; 
+        text-align: center;     
+        gap: 30px;              
+        margin: 30px auto;      
+    }
+
+    .mainphotocat {
+        width: 280px;    
+        height: 280px;
+    }
+    
+}
+ @media (max-width: 600px) {
+    .count {
+        display:grid;
+         grid-template-columns:repeat(2, 1fr);
+    gap: 20px;
+    max-width: 1500px;
+    margin: 0 auto;  }
+ }
+
+     
+
+
+
+    </style>
+</head>
+
+<body>
+    <header class="nav">
+        <a href="index.html">
+            <img src="logo.png" alt="Логотип притулку" class="logo">
+        </a>
+        <div class="words">
+            <a href="pets.html">Знайти друга</a>
+            <a href="form.html">Записатися на зустріч</a>
+        </div>
+    </header>
+
+    <div class="info">
+        <div class="text-info">
+            <h1>Допомога безхатнім тваринам онлайн</h1>
+            <h2>Help-Pet — це онлайн ресурс з прилаштування та допомоги безхатнім тваринам.</h2>
+            <p>Мрієш про домашнього улюбленця? Знайди його тут.</p>
+            <a href="pets.html" class="btn-find">Знайти друга</a>
+        </div>
+
+        <img src="mainphotocat.png" alt="Тварини з притулку" class="mainphotocat">
+    </div>
+    <div class="Results">
+        <p class="resglad">Результати Help-Pet</p>
+        <div class="count">
+            <div class="fullinfo">
+            <p class="partcount">14 543</p>
+                <p class="text-info">Прилаштованих тварин.</p>
+                </div>
+                 <div class="fullinfo">
+            <p class="partcount">6723</p>
+                <p class="text-info">Надано безкоштовних ветеринарських консультацій.</p>
+                </div>
+                <div class="fullinfo">
+            <p class="partcount">193</p>
+                <p class="text-info">Тонни корму передано притулку</p>
+                 </div>
+                 <div class="fullinfo">
+            <p class="partcount">1488</p>
+                <p class="text-info">Упаковок ветпрепаратів передано притулкам</p>
+                </div>
+       </div>
+    </div>
+     <footer>
+    <div class="footer-container">
+        <span>© 2026 Help-Pet — Притулок для тварин</span>
+        <span>м. Львів • +38 (099) 123-45-67</span>
+    </div>
+</footer>
+</body>
+</html>
